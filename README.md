@@ -3,7 +3,7 @@
 ## 💫 About Me: <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Skull%20and%20Crossbones.png" alt="Skull and Crossbones" width="30" height="30" />
 👀 i'm looking for FrontEnd Developer Role and i'm Freelancer <br>💬 Ask me about FrontEnd Development , web Animations , GSAP animation , Framer motion<br>📫 How to reach me sahilsaundale@gmail.com / https://www.linkedin.com/in/sahil-saundale/<br>
 😄 Pronouns: He/Him <br>
-⚡ Fun fact: I don’t always test my code, but when I do, I do it in production. 💀☠️ <br>
+⚡ Fun fact: i just know, how to work with things ... 💀☠️ <br>
 <img  align="right" alt="code" width="200"  src="https://media4.giphy.com/media/mTPjPA6SSXgTsnZ1Dh/giphy.gif?cid=ecf05e47l8a4sans2hiaolv0ub7qpiif2br8v8kjrjn1noaq&ep=v1_gifs_search&rid=giphy.gif&ct=g">
 
 ### 🌐 Socials:
